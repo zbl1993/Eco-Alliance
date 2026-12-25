@@ -1,0 +1,7 @@
+# Office / LibreOffice lock files
+.~lock.*
+~$*
+
+# OS temporary files
+.DS_Store
+Thumbs.db
